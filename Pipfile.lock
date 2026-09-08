@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "eb9a9f00f4046a0f5dd6e918b32f7f301a31560e241fd18a8a86dfb407400188"
+            "sha256": "692c80ff5485aea9c4f1507bc93e48810aa728680d2d4fbd2bf4dfb11ce2ca7e"
         },
         "pipfile-spec": 6,
         "requires": {},
@@ -600,12 +600,11 @@
                 "essential"
             ],
             "hashes": [
-                "sha256:924e861b51466e4e78673ae6255cacc545f52391408f8cf5095cf27b49a1cf16",
-                "sha256:e5f3ed9db50df15627c9b8ea7c7df481803a57d5ff71c59d76caedabd0ae056e"
+                "sha256:be8217bbc3b97cbf9eb8485dff85dbe86f466aa1ea71cd1ae3f18067624e37ac",
+                "sha256:f172322f8c823af200b47a6820eab7dd68132e2e8bcdc90e0e06a90dbdffd883"
             ],
-            "index": "pypi",
             "markers": "python_version >= '3.9'",
-            "version": "==1.43.73"
+            "version": "==1.43.89"
         },
         "botocore": {
             "hashes": [
@@ -1526,27 +1525,27 @@
         },
         "mypy-boto3-ec2": {
             "hashes": [
-                "sha256:25b24fb2fc7d56164aebfc00062a0e434e923b89b9378f004bb9fae6e390f41f",
-                "sha256:5de1e6c0c8d0b51badcc88ce06a55ffdc1ca42b8cd4fcbf5e40255da7dee1757"
+                "sha256:0a6cc64c9a6d7b9c4d20349705831eff375a5c2186734f0c9338f6375b1f9aa7",
+                "sha256:fd6b7f33544f40d7c29707ab8a1a55af8209a47d39f9bcb60a40e8a10e62b572"
             ],
             "markers": "python_version >= '3.9'",
-            "version": "==1.43.67"
+            "version": "==1.43.89"
         },
         "mypy-boto3-lambda": {
             "hashes": [
-                "sha256:bc097cdcb8d4a87e2685551bbaf39e583f1b603b38a6b45c784df83847819971",
-                "sha256:c0f7e6d984c0fc5120966786915ef3012e9ccc9d382de412e0b71f309667851c"
+                "sha256:13c8625846d73b4792bb87f806298442118747b57c0f9ea13001fe9fd0095cbf",
+                "sha256:8b31847e36ecf676bc9ec0ceefd114051682176f28a5332a31c5c2b9203d29b1"
             ],
             "markers": "python_version >= '3.9'",
-            "version": "==1.43.60"
+            "version": "==1.43.86"
         },
         "mypy-boto3-rds": {
             "hashes": [
-                "sha256:0137b41e3b9cefb0db38340c32fbc4ddb84617f625b3e83cf9b8e52c7d101850",
-                "sha256:d8327c8753d732221fe4a22fa9d131d7b652e381f3f0c5d570ce716cd91cd552"
+                "sha256:3120ff8c12e9d8ab151517ab99199bbd63c9c9b952e4aab34940f95f69798eb4",
+                "sha256:9e12cd32e651d23943eaff31ae9a885490f8d98b9bc443743ffad63792d5e9bf"
             ],
             "markers": "python_version >= '3.9'",
-            "version": "==1.43.62"
+            "version": "==1.43.82"
         },
         "mypy-boto3-s3": {
             "hashes": [
